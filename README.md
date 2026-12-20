@@ -8,90 +8,28 @@ Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://git
 2. Siga os passos abaixo, copiando cada prompt para o DIO Agent.
 3. Preencha a seção [Minha entrega](#minha-entrega) e entregue o link da sua cópia na DIO.
 
-## 1. Configure o DIO Agent
-
-- Instale um harness. Recomendamos o [Google Antigravity](https://antigravity.google/docs), mas qualquer um [da lista do DIO Agent](https://github.com/digitalinnovationone/dio-agent#-comece-em-3-passos) funciona.
-- Baixe o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **Code**, **Download ZIP**, e extraia.
-- No harness, abra a pasta que tem o arquivo `AGENTS.md` e mande:
-
-```
-Oi!
-Quem é você e como pode me ajudar nos meus estudos na DIO?
-```
-
-Se ele se apresentar como DIO Agent, está tudo certo.
-
-## 2. Estudar
-
-Troque o conceito pelo que você quer entender:
-
-```
-Me explica o que é uma skill de um agente de IA.
-Meu nível: uso IA no dia a dia, mas nunca configurei um agente.
-```
-
-## 3. Praticar
-
-Use um desafio em que você travou ou este exemplo:
-
-```
-Estou travado em um Desafio de Código da DIO.
-O desafio pede a soma de todos os números de 1 até N.
-Meu código imprime só o último número, não a soma:
-let n = parseInt(gets());
-let soma = 0;
-for (let i = 1; i <= n; i++) {
-  soma = i;
-}
-print(soma);
-Me ajuda a destravar sem dar a resposta pronta.
-```
-
-## 4. Planejar
-
-Preencha os colchetes com a sua Trilha:
-
-```
-Quero montar um plano de estudos.
-Trilha: [link do seu Bootcamp ou Formação]
-Objetivo: concluir em [4 semanas].
-Meu nível: [iniciante, intermediário ou avançado].
-Tempo: [1 hora por dia, de segunda a sexta].
-```
-
-## Bônus: seu próximo passo
-
-Se você quer construir com IA:
-
-```
-Quero escolher meu próximo passo na Carreira AI Builder.
-Quero construir: [um app para os pedidos do meu negócio].
-Programação: [nenhuma, o básico ou trabalho com isso].
-Objetivo: [tirar uma ideia do papel].
-```
-
----
-
-## Minha entrega
-
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="965" height="312" alt="image" src="https://github.com/user-attachments/assets/3e81da19-457f-4ca0-9506-247850e15ea3" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="992" height="652" alt="image" src="https://github.com/user-attachments/assets/163bc7b8-68ab-4865-a3ad-c0cab71bf262" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="760" height="755" alt="image" src="https://github.com/user-attachments/assets/c8b59236-b5bd-47f7-907b-8bf2bed8ecd9" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="748" height="727" alt="image" src="https://github.com/user-attachments/assets/81dfc2a0-8ff8-451e-ac94-01ae6ba33ad8" />
+<img width="726" height="716" alt="image" src="https://github.com/user-attachments/assets/b8c7b605-d658-4f9e-b1d6-8f7f08633eda" />
+<img width="706" height="287" alt="image" src="https://github.com/user-attachments/assets/42ac9696-1a1a-4138-9fc7-dc34bf8fee71" />
+
+### Bônus: seu próximo passo
+
+<img width="745" height="657" alt="image" src="https://github.com/user-attachments/assets/d86fb984-d4cf-4f37-9b81-e342c17079be" />
+<img width="738" height="362" alt="image" src="https://github.com/user-attachments/assets/8b7a6f2d-d940-4778-9528-31bb5944179b" />
 
 ### Como foi para você
-
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Interessante o desafio
